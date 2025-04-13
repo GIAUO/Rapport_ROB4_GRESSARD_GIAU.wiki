@@ -9,4 +9,4 @@ Voici le code Arduino
 
 Le code de la Jetson se situe dans le dossier "code" de celle-ci. Le fichier s'appelle "test.py"
 
-Pour executer ce code, il faudra au préalable se mettre dans l'environnement virtuel dédié en éxécutant les commande suivantes "cd venv" et "source myenv/bin/activate". Ensuite il faudra autoriser l’accès aux périphériques afin de récupérer les images de la caméra, il faudra donc executer les commandes suivantes "ll /dev/ttyUSB0", "chmod 777 !$" et "sudo !!" 
+Pour exécuter ce code, il faudra au préalable se mettre dans l'environnement virtuel dédié en exécutant les commande suivantes "cd venv" et "source myenv/bin/activate". Ensuite il faudra autoriser l’accès aux périphériques afin de récupérer les images de la caméra, il faudra donc exécuter les commandes suivantes "ll /dev/ttyUSB0", "chmod 777 !$" et "sudo !!" 
